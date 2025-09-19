@@ -1,0 +1,10 @@
+{% extends 'home.html' %}
+{% block content %}
+<h1>welcome to the dashboard</h1>
+{% if userdata %}
+{{userdata.name}}
+{{userdata.email}}
+{{userdata.contact}}
+{{userdata.password}}
+{% endif %}
+{% endblock %}

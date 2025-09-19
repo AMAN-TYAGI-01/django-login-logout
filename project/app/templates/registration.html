@@ -1,0 +1,17 @@
+{% extends 'home.html' %}
+
+{% block content %}
+<h1>welcome to registration page</h1>
+{{msg1}}
+{{msg3}}
+<form action="{% url 'registration' %}" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    Name: <input type="text" name="name">
+    Email: <input type="email" name="email">
+    Contact: <input type="number" name="contact">
+    Password: <input type="password" name="password">
+    cpassword: <input type="password" name="cpassword">
+    <input type="submit">
+</form>
+
+{% endblock %}
